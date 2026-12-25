@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# Local runtime (auto-downloaded Node.js)
+.runtime/
+
+# Local runtime data (recreated automatically)
+data/decision_compass.db
+data/decision_compass.db-shm
+data/decision_compass.db-wal
+reports/*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
